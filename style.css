@@ -1,20 +1,26 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 .social img, .contact img{
     /*adjust dimensions for social media images  */
-    width: 20px;
+    width: 15px;
     height: auto;
+}
+.social{
+    display: flex;
+    gap: 10px;
 }
 
 .contact {
-    
     display: flex;
-    gap: 20px;
+    gap: 30px;
 }
 .container{
     /*the main container for content*/
     background: rgba(255, 255, 255, 1);
     position: relative;
-    height: 100vh;
+    z-index: 0;
+    display: flex;
+    justify-content: center;
+    
 
 }
 .container::before{
@@ -27,8 +33,11 @@
     height: 100%;
     background: rgba(8, 145, 178, 255);
     clip-path: polygon(0% 0%, 100% 0%, 100% 20%, 0% 45%);
+    
+    
 }
 .foot{
+    /*styling the contact and image at the foot*/
     background: rgba(8, 145, 178, 255);
     display: flex;
     justify-content: center;
@@ -41,4 +50,42 @@
 .footImage{
     width: 35%;
     height: auto;
+}
+.myProjects{
+    /*styling the hub containing the projects*/
+    position: relative;
+    z-index: 1;
+    margin: 10px 10px 20px 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.top{
+    /* the top of each project*/
+    background: rgba(158, 28, 28, 255);
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+}
+.bottom{
+    /*the bottom of each project with colour with*/
+   
+    padding: 10px 20px 50px;
+
+}
+.top, .bottom{
+    border: 1px solid;
+    
+}
+.projects{
+    /*each individual projects*/
+    width: 300px;
+    box-shadow: 0px 10px 20px 10px white;
+    
+}
+.items{
+    display: flex;
+    justify-content: space-between;
 }
